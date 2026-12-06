@@ -1,0 +1,13 @@
+AlgoMap validation summary
+
+Source list: 166 entries, 158 unique problem keys.
+Code variants: 158 x 3 languages = 474 distinct problem/language fragments; 498 display instances when repeated source entries are counted.
+Coverage audit: 0 missing fragments; 0 one-line fragments; 113 non-Easy entries with working visual walkthrough data; 0 visual initialization failures.
+Java API audit: no forbidden String convenience methods or built-in collection classes found.
+Compilation:
+- C11: 158/158 syntax pass with helper/type stubs.
+- C++17: 158/158 syntax pass with helper/type stubs.
+- Java: 158/158 javac pass with helper/type stubs.
+Representative runtime tests: passed for reverseArray, electricityBill (50 units => 161; 20 units => 125), maxStudents sample (4), totalStrength sample ([1,3,1,2] => 44), reverseLetters special-character preservation, and hex/octal conversion.
+
+Not exhaustive runtime/unit testing. Node types, allocation helpers, and caller-owned arrays/buffers must match each fragment's signature. Source ambiguities and fixed-range assumptions are documented in README_algomap.txt and on affected problem cards.
